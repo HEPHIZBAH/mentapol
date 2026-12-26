@@ -20,8 +20,8 @@ window.SITE = {
 
   photos: {
     hero: "assets/img/rev-goodness-udoh.webp",
-    about: "assets/img/kenya-stage.webp",
-    aboutAlt: "Two men in front of the stage at the General Gathering in Nairobi, Kenya"
+    about: "assets/img/teaching-hand.webp",
+    aboutAlt: "Rev. Goodness Udoh teaching with a microphone at the General Gathering in Nairobi, Kenya"
   },
 
   about: {
@@ -55,9 +55,12 @@ window.SITE = {
   ],
 
   gallery: [
+    { src: "assets/img/teaching-hand.webp", alt: "Rev. Goodness Udoh teaching with a microphone at a lectern", caption: "Teaching at the General Gathering, Nairobi, October 2026" },
     { src: "assets/img/group-church.webp", alt: "Men and women standing together in front of a church stage", caption: "Church event, August 2026" },
     { src: "assets/img/group-steps.webp", alt: "A large group of men and women on the steps of a building", caption: "Group photo, November 2026" },
-    { src: "assets/img/kenya-table.webp", alt: "Three men at a conference table holding a framed photograph", caption: "General Gathering, Nairobi, October 2026" }
+    { src: "assets/img/teaching-raised.webp", alt: "Rev. Goodness Udoh raises a hand to his ear while speaking", caption: "General Gathering, Nairobi, October 2026" },
+    { src: "assets/img/kenya-table.webp", alt: "Three men at a conference table holding a framed photograph", caption: "General Gathering, Nairobi, October 2026" },
+    { src: "assets/img/kenya-stage.webp", alt: "Two men in front of the stage at the General Gathering", caption: "General Gathering, Nairobi, October 2026" }
   ],
 
   // Real words from real people only. { quote: "", name: "", role: "Children's pastor, ..." }
