@@ -156,3 +156,5 @@ footer .brand{color:var(--white);margin-bottom:14px}footer li a{display:inline-b
 .viewer::backdrop{background:rgba(4,10,28,.88)}
 .viewer img{max-width:100%;max-height:calc(96vh - 170px);width:auto;height:auto;margin:auto}
 .viewer p{margin:12px 0}.viewer div{display:flex;gap:10px;justify-content:center}.viewer .btn{min-height:46px;padding:8px 18px;font-size:16px}
+.isbn{font-size:16px;color:var(--soft);margin-top:10px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;align-items:center;max-width:980px}.trio img{width:100%;height:auto}
