@@ -52,17 +52,29 @@
   }, "2 or 3 certificates, awards or ordination photos, each with its name, issuer and year.");
 
   // Shop
+  // The button takes its name from the link: "Buy on Amazon", "Buy on Selar", or "Buy from seller".
+  function seller(url) {
+    var host = ""; try { host = new URL(url).hostname; } catch (e) {}
+    if (/(^|\.)(amazon\.|amzn\.)|^a\.co$/.test(host)) return "Buy on Amazon";
+    if (/(^|\.)selar\./.test(host)) return "Buy on Selar";
+    return "Buy from seller";
+  }
   function product(p) {
-    var ask = "Good day. I want to buy the " + p.type.toLowerCase() + " \"" + p.title + "\"." + (p.price ? "" : " How much is it?");
-    var a = h("a", { "class": "btn navy", text: "Buy on WhatsApp", href: C.whatsapp ? waLink(ask) : "contact.html" });
+    var links = (p.links || []).filter(function (u) { return /^https?:\/\//.test(u); });
+    var buttons = links.map(function (u) {
+      return h("a", { "class": "btn navy", text: seller(u), href: u, target: "_blank", rel: "noopener", "aria-label": seller(u) + ": " + p.title });
+    });
+    if (!links.length) {
+      var ask = "Good day. Where can I get the " + p.type.toLowerCase() + " \"" + p.title + "\"?";
+      buttons = [h("a", { "class": "btn navy", text: "Ask where to get it", href: C.whatsapp ? waLink(ask) : "contact.html", "aria-label": "Ask on WhatsApp where to get " + p.title })];
+    }
     var cover = p.cover ? h("img", { src: p.cover, alt: "Cover of " + p.title, loading: "lazy" })
                         : h("div", { "class": "nocover", "aria-hidden": "true" }, [h("b", { text: p.title }), h("span", { text: "Goodness Udoh" })]);
-    return h("li", {}, [cover, h("h3", { text: p.title }), p.subtitle && h("p", { "class": "sub", text: p.subtitle }), h("p", { text: p.about }), h("p", { "class": "price", text: p.price || "Ask for the price" }), a]);
+    return h("li", {}, [cover, h("h3", { text: p.title }), p.subtitle && h("p", { "class": "sub", text: p.subtitle }), h("p", { text: p.about }), h("div", { "class": "buy" }, buttons)]);
   }
-  var pNeed = "each book, CD and manual: title, price, two-line description and a straight photo of the front cover.";
+  var pNeed = "each book, CD and manual: title, seller link, two-line description and a straight photo of the front cover.";
   fill("#shop-preview", S.products.slice(0, 3), product, pNeed, true);
   fill("#shop-list", S.products, product, pNeed, true);
-  fill("#payment", S.payment ? [S.payment] : [], function (p) { return h("p", { text: p }); }, "how people should pay: bank transfer or a Paystack link.");
 
   // Trainings and testimonials
   fill("#gallery", S.gallery, function (g) { return h("figure", {}, [h("img", { src: g.src, alt: g.alt, loading: "lazy" }), h("figcaption", { text: g.caption })]); }, "training photos: teachers and workers listening, children joyful and safe, church leaders or security men.");

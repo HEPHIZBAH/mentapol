@@ -33,27 +33,26 @@ window.SITE = {
     ]
   },
 
-  // Add a price as price: "\u20a63,000". Leave it "" to show "Ask for the price".
+  // Paste seller links between the brackets: links: ["https://www.amazon.com/dp/..."]
+  // The button names itself (Buy on Amazon, Buy on Selar, Buy from seller). For two sellers: ["link one", "link two"].
+  // While links is empty, the button opens WhatsApp to ask where to get the book.
   // The first three show on the home page.
   products: [
-    { type: "Book", title: "Put Safety In The Mind Of A Child", subtitle: "Life-saving Security Lessons for Children, Parents and Teachers", price: "",
+    { type: "Book", title: "Put Safety In The Mind Of A Child", subtitle: "Life-saving Security Lessons for Children, Parents and Teachers", links: [],
       about: "Before A-B-C, SAFETY. Simple, unforgettable lessons that teach a child Ask First, Code Word, Shout and Tell, and protect them from strangers, abuse, kidnap and accidents.",
       cover: "assets/img/book-put-safety.webp" },
-    { type: "Book", title: "Wise As Serpents, Harmless As Doves", subtitle: "A Handbook of Practical Security for African Pastors, Churches and Christian Homes", price: "",
+    { type: "Book", title: "Wise As Serpents, Harmless As Doves", subtitle: "A Handbook of Practical Security for African Pastors, Churches and Christian Homes", links: [],
       about: "Jesus commanded it. This handbook shows pastors how to obey it. Practical church security, protection of worshippers, children, offerings, premises and the pastor's family, without losing our Christian witness.",
       cover: "assets/img/book-wise-as-serpents.webp" },
-    { type: "Book", title: "Security & Safety Education For Children", subtitle: "Book & Workbook", price: "",
+    { type: "Book", title: "Security & Safety Education For Children", subtitle: "Book & Workbook", links: [],
       about: "The complete MENTAPOL curriculum for ages 6 to 13. Bible story, real-life story, safety skill, role-play and prayer in every lesson. For Sunday schools, Christian schools and parents at home.", cover: "" },
-    { type: "Book", title: "Security Alert", subtitle: "1000+ Security and Safety Tips For Every Occasion", price: "",
+    { type: "Book", title: "Security Alert", subtitle: "1000+ Security and Safety Tips For Every Occasion", links: [],
       about: "Your pocket bodyguard. Over 1,000 tested tips for home, church, school, road, travel, office, market, phone and internet. Open any page, save a life.", cover: "" },
-    { type: "Book", title: "Be Sober, Be Vigilant", subtitle: "Balancing Our Faith With Active Vigilance", price: "",
+    { type: "Book", title: "Be Sober, Be Vigilant", subtitle: "Balancing Our Faith With Active Vigilance", links: [],
       about: "We pray, and we watch. This book destroys the false choice between faith and security. God is our Keeper, and He has given us eyes to keep watch.", cover: "" },
-    { type: "Book", title: "Shine Your Eyes", subtitle: "Be Security Conscious", price: "",
+    { type: "Book", title: "Shine Your Eyes", subtitle: "Be Security Conscious", links: [],
       about: "The Nigerian street wisdom, turned into a security doctrine. How to read people, places and danger signs before trouble starts. Prevention is cheaper than rescue.", cover: "" }
   ],
-
-  // How people pay, shown on the shop page, e.g. "Bank transfer. We send the account details on WhatsApp."
-  payment: "",
 
   gallery: [
     { src: "assets/img/group-church.webp", alt: "Men and women standing together in front of a church stage", caption: "Church event, August 2026" },
