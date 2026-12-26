@@ -95,7 +95,7 @@ section{padding:var(--gap) 0}
 .price{font-weight:700;margin:6px 0}.shop .btn{margin-top:16px;width:100%}.shop .needed,.gallery .needed{grid-column:1/-1}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:36px}
 .gallery figcaption{margin-top:10px}
-.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery img{width:100%;height:auto}
 #testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px;margin-top:36px}
 figure{margin:0}blockquote{margin:0 0 12px;font-size:21px;line-height:1.45}figcaption{font-weight:650;color:var(--soft)}
 #teaching-text{max-width:42em}#teaching-text.short p:nth-child(n+3){display:none}
@@ -143,6 +143,16 @@ footer .brand{color:var(--white);margin-bottom:14px}footer li a{display:inline-b
 @media(min-width:900px){.shop{grid-template-columns:repeat(3,minmax(0,1fr))}.shop img,.nocover{height:auto;max-height:440px}}
 .shop .buy{margin-top:auto;padding-top:18px;display:grid;gap:10px}.shop li .buy .btn{margin:0}
 .pic{width:100%;height:auto;margin-top:28px}
-.gallery{gap:28px 16px}.gallery img{height:auto}
-@media(min-width:900px){.two.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:900px){.two.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
 @media(max-width:860px){.pic{max-width:560px}}
+/* Galleries: pictures keep their own shape and fill three columns, two on a phone */
+.gallery{display:block;columns:3;column-gap:16px}
+.gallery figure{break-inside:avoid;margin:0 0 26px}
+
+.gallery figcaption{font-size:16px;line-height:1.4;margin-top:8px}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+@media(max-width:860px){.gallery{columns:2;column-gap:12px}.gallery figure{margin-bottom:20px}.gallery figcaption{font-size:15px}}
+.viewer{border:0;padding:16px;background:var(--deep);color:var(--white);max-width:min(1200px,96vw);max-height:96vh;text-align:center}
+.viewer::backdrop{background:rgba(4,10,28,.88)}
+.viewer img{max-width:100%;max-height:calc(96vh - 170px);width:auto;height:auto;margin:auto}
+.viewer p{margin:12px 0}.viewer div{display:flex;gap:10px;justify-content:center}.viewer .btn{min-height:46px;padding:8px 18px;font-size:16px}
