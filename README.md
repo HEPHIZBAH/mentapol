@@ -7,7 +7,7 @@ Plain HTML, CSS and JavaScript. No build step, hosted free on GitHub Pages.
 
 | To change | Edit |
 | --- | --- |
-| WhatsApp, email, photos, books and prices, testimonials, bio, teaching | `assets/js/content.js` |
+| WhatsApp, email, photos, books and seller links, testimonials, bio, teaching | `assets/js/content.js` |
 | Wording of a page | that page's `.html` file |
 | Colours and layout | `assets/css/site.css` |
 
@@ -15,7 +15,7 @@ Put photos in `assets/img/`. Resize them to about 1600px wide and under 300 KB e
 
 ## Still to add
 
-- Price of each book, and how people should pay
+- Seller link for each book
 - Front covers for Security & Safety Education For Children, Security Alert, Be Sober Be Vigilant, and Shine Your Eyes
 - Real testimonials, with name and church or school
 - City, Facebook and YouTube links
@@ -30,7 +30,7 @@ Every change saved to `main` goes live after a minute or two.
 
 ## Shop
 
-Orders and payment happen on WhatsApp, not on this site. GitHub Pages does not allow sites that are mainly for selling. Move to other hosting before adding a cart or card payment.
+No payment is taken on this site. Each book links to an outside seller such as Amazon. Paste the link into `links: []` for that book in `assets/js/content.js`.
 
 ## Later: own domain
 
