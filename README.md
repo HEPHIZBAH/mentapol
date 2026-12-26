@@ -16,10 +16,10 @@ Put photos in `assets/img/`. Resize them to about 1600px wide and under 300 KB e
 ## Still to add
 
 - Seller link for each book
-- Front covers for Security & Safety Education For Children, Security Alert, Be Sober Be Vigilant, and Shine Your Eyes
+- Front covers for Security Alert and Shine Your Eyes
+- Correct ISBN for Security Alert (the number supplied fails the ISBN check)
 - Real testimonials, with name and church or school
 - City, Facebook and YouTube links
-- The "Security in Christ" essay
 
 Get a parent's written permission for any photo with a recognisable child. Never publish a child's name or school with the photo.
 
