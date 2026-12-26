@@ -142,3 +142,7 @@ footer .brand{color:var(--white);margin-bottom:14px}footer li a{display:inline-b
 .two.mid img,#about-photo img{height:auto}
 @media(min-width:900px){.shop{grid-template-columns:repeat(3,minmax(0,1fr))}.shop img,.nocover{height:auto;max-height:440px}}
 .shop .buy{margin-top:auto;padding-top:18px;display:grid;gap:10px}.shop li .buy .btn{margin:0}
+.pic{width:100%;height:auto;margin-top:28px}
+.gallery{gap:28px 16px}.gallery img{height:auto}
+@media(min-width:900px){.two.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.pic{max-width:560px}}
