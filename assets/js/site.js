@@ -70,7 +70,7 @@
     }
     var cover = p.cover ? h("img", { src: p.cover, alt: "Cover of " + p.title, loading: "lazy" })
                         : h("div", { "class": "nocover", "aria-hidden": "true" }, [h("b", { text: p.title }), h("span", { text: "Goodness Udoh" })]);
-    return h("li", {}, [cover, h("h3", { text: p.title }), p.subtitle && h("p", { "class": "sub", text: p.subtitle }), h("p", { text: p.about }), h("div", { "class": "buy" }, buttons)]);
+    return h("li", {}, [cover, h("h3", { text: p.title }), p.subtitle && h("p", { "class": "sub", text: p.subtitle }), h("p", { text: p.about }), (p.isbn || p.year) && h("p", { "class": "isbn", text: [p.year && "Published " + p.year, p.isbn && "ISBN " + p.isbn].filter(Boolean).join(". ") }), h("div", { "class": "buy" }, buttons)]);
   }
   var pNeed = "each book, CD and manual: title, seller link, two-line description and a straight photo of the front cover.";
   fill("#shop-preview", S.products.slice(0, 3), product, pNeed, true);
