@@ -54,13 +54,17 @@ window.SITE = {
       about: "The Nigerian street wisdom, turned into a security doctrine. How to read people, places and danger signs before trouble starts. Prevention is cheaper than rescue.", cover: "" }
   ],
 
+  // size is optional: "width x height" of the photo stops the page jumping while it loads.
   gallery: [
-    { src: "assets/img/teaching-hand.webp", alt: "Rev. Goodness Udoh teaching with a microphone at a lectern", caption: "Teaching at the General Gathering, Nairobi, October 2026" },
-    { src: "assets/img/group-church.webp", alt: "Men and women standing together in front of a church stage", caption: "Church event, August 2026" },
-    { src: "assets/img/group-steps.webp", alt: "A large group of men and women on the steps of a building", caption: "Group photo, November 2026" },
-    { src: "assets/img/teaching-raised.webp", alt: "Rev. Goodness Udoh raises a hand to his ear while speaking", caption: "General Gathering, Nairobi, October 2026" },
-    { src: "assets/img/kenya-table.webp", alt: "Three men at a conference table holding a framed photograph", caption: "General Gathering, Nairobi, October 2026" },
-    { src: "assets/img/kenya-stage.webp", alt: "Two men in front of the stage at the General Gathering", caption: "General Gathering, Nairobi, October 2026" }
+    { src: "assets/img/action-pointing.webp", size: "589x808", alt: "Rev. Goodness Udoh points up at a screen titled Merging natural and spiritual strategies", caption: "General Gathering, Nairobi, October 2026" },
+    { src: "assets/img/group-church.webp", size: "731x547", alt: "Men and women standing together in front of a church stage", caption: "Church event, August 2026" },
+    { src: "assets/img/action-walking.webp", size: "1140x708", alt: "Rev. Goodness Udoh walks across the stage, microphone in hand, gesturing as he explains", caption: "General Gathering, Nairobi, October 2026" },
+    { src: "assets/img/teaching-hand.webp", size: "960x695", alt: "Rev. Goodness Udoh teaching with a microphone at a lectern", caption: "General Gathering, Nairobi, October 2026" },
+    { src: "assets/img/group-steps.webp", size: "731x547", alt: "A large group of men and women on the steps of a building", caption: "Group photo, November 2026" },
+    { src: "assets/img/action-definitions.webp", size: "589x455", alt: "A screen showing his definitions of wisdom, serpents and security beside live video of Rev. Goodness Udoh", caption: "His definitions of wisdom and security, on screen" },
+    { src: "assets/img/action-explaining.webp", size: "940x638", alt: "Rev. Goodness Udoh speaks with force, one hand raised", caption: "General Gathering, Nairobi, October 2026" },
+    { src: "assets/img/kenya-table.webp", size: "731x547", alt: "Three men at a conference table holding a framed photograph", caption: "General Gathering, Nairobi, October 2026" },
+    { src: "assets/img/action-applause.webp", size: "1334x768", alt: "People in the front rows clap as Rev. Goodness Udoh takes his seat", caption: "Applause in Nairobi, October 2026" }
   ],
 
   // Real words from real people only. { quote: "", name: "", role: "Children's pastor, ..." }

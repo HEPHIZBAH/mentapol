@@ -77,12 +77,37 @@
   fill("#shop-list", S.products, product, pNeed, true);
 
   // Trainings and testimonials
-  fill("#gallery", S.gallery, function (g) { return h("figure", {}, [h("img", { src: g.src, alt: g.alt, loading: "lazy" }), h("figcaption", { text: g.caption })]); }, "training photos: teachers and workers listening, children joyful and safe, church leaders or security men.");
+  fill("#gallery", S.gallery, function (g) {
+    var d = (g.size || "").split("x"), at = { src: g.src, alt: g.alt, loading: "lazy" };
+    if (d[1]) { at.width = d[0].trim(); at.height = d[1].trim(); }
+    return h("figure", {}, [h("img", at), h("figcaption", { text: g.caption })]); }, "training photos: teachers and workers listening, children joyful and safe, church leaders or security men.");
   fill("#testimonials", S.testimonials, function (q) {
     return h("figure", {}, [h("blockquote", { text: q.quote }), h("figcaption", { text: q.name + ", " + q.role })]);
   }, "2 or 3 real comments from people he has trained, with name and church or school.");
   var proof = $("#proof");
   if (proof && !S.draft && !S.gallery.length && !S.testimonials.length) proof.hidden = true;
+
+  // Tap a gallery picture to see it larger
+  var pics = all(".gallery figure img");
+  if (pics.length && window.HTMLDialogElement) {
+    var big = h("img", { alt: "" }), cap = h("p"), now = 0;
+    var btn = function (t, f) { var b = h("button", { type: "button", "class": "btn", text: t }); b.addEventListener("click", f); return b; };
+    var show = function (n) {
+      now = (n + pics.length) % pics.length;
+      var i = pics[now], c = i.closest("figure").querySelector("figcaption");
+      big.src = i.src; big.alt = i.alt; cap.textContent = c ? c.textContent : "";
+    };
+    var box = h("dialog", { "class": "viewer", "aria-label": "Picture" }, [big, cap, h("div", {}, [
+      btn("Previous", function () { show(now - 1); }), btn("Next", function () { show(now + 1); }), btn("Close", function () { box.close(); })])]);
+    document.body.appendChild(box);
+    box.addEventListener("click", function (e) { if (e.target === box) box.close(); });
+    box.addEventListener("keydown", function (e) { if (e.key === "ArrowLeft") show(now - 1); if (e.key === "ArrowRight") show(now + 1); });
+    pics.forEach(function (i, n) {
+      var b = h("button", { type: "button", "class": "zoom", "aria-label": "See larger: " + i.alt });
+      i.parentNode.insertBefore(b, i); b.appendChild(i);
+      b.addEventListener("click", function () { show(n); box.showModal(); });
+    });
+  }
 
   // Teaching
   var tt = $("#teaching-title"); if (tt) tt.textContent = S.teaching.title;
