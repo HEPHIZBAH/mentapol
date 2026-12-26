@@ -141,3 +141,4 @@ footer .brand{color:var(--white);margin-bottom:14px}footer li a{display:inline-b
 #about-photo img{width:100%}
 .two.mid img,#about-photo img{height:auto}
 @media(min-width:900px){.shop{grid-template-columns:repeat(3,minmax(0,1fr))}.shop img,.nocover{height:auto;max-height:440px}}
+.shop .buy{margin-top:auto;padding-top:18px;display:grid;gap:10px}.shop li .buy .btn{margin:0}
